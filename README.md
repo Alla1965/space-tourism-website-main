@@ -68,5 +68,4 @@ Responsive layouts ensure that navigation, typography, images, and content remai
  - Live Site: https://space-tourism-website-main-gules.vercel.app
   
 ## Author
- - GitHub - [Alla1965](https://github.com/Alla1965/space-tourism-website-main)
- -
+ - LinkedIn: [Alla Savranska](https://www.linkedin.com/in/alla-savranska/)
